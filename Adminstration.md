@@ -1,3 +1,6 @@
+> ℹ️ Plugin has been tested on **Paper/Purpur: 1.21, 1.21.1**
+> ⚠️ This project is in development. Some features may not work correctly.
+
 # Installation
 1. Download the [latest](https://github.com/teraprath/WizardAPI/releases/latest) version and put the `WizardAPI.jar` into your `plugins/` Folder.
 2. Restart your server and type /wizard to show command usage.
