@@ -3,25 +3,21 @@
 > ⚠️ Currently not available.
 ## Using Gradle
 > ⚠️ Currently not available.
-## Manual
-1. Download the [latest](https://github.com/teraprath/WizardAPI/releases/latest) version
-2. Add `WizardAPI.jar` file to your project. (Example: Create `libs/` folder in root directory and move the `.jar`-File)<br>
 
-**Maven**
-```xml
-<dependency>
-    <groupId>dev.mending</groupId>
-    <artifactId>WizardAPI</artifactId>
-    <version>{VERSION}</version>
-    <scope>provided</scope>
-    <systemPath>${project.basedir}/libs/WizardAPI-{VERSION}.jar</systemPath>
-</dependency>
+## Plugin Dependency
+You need to add WizardAPI as dependency in your plugin.
+**plugin.yml**
+```yaml
+depend: [WizardAPI]
 ```
-**Gradle**
-```gradle
-compileOnly files('libs/WizardAPI-{VERSION}jar')
+**paper-plugin.yml**
+```yaml
+dependencies:
+  server:
+    WizardAPI:
+      load: BEFORE
+      required: true
 ```
-
 # Getting Started
 ```java
 
