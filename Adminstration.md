@@ -1,7 +1,7 @@
 # Installation
-1. Download the latest version of WizardAPI and put the `WizardAPI.jar` into your `plugins/` Folder.
+1. Download the [latest](https://github.com/teraprath/WizardAPI/releases/latest) version and put the `WizardAPI.jar` into your `plugins/` Folder.
 2. Restart your server and type /wizard to show command usage.
-3. Add your own Wands & Spells using the [Development API](https://github.com/teraprath/WizardAPI/wiki)
+3. Add your own Wands & Spells using the [Development API](https://github.com/teraprath/WizardAPI/wiki/Development-API)
 
 # Configuration
 > You want to reveice update notifications? (Recommended: true)
