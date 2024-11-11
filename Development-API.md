@@ -5,8 +5,9 @@
 > ⚠️ Currently not available.
 ## Manual
 1. Download the [latest](https://github.com/teraprath/WizardAPI/releases/latest) version
-2. Add `WizardAPI.jar` file to your project. (Example: Create `libs/` folder in root directory and move the `.jar`-File)
-#### Maven
+2. Add `WizardAPI.jar` file to your project. (Example: Create `libs/` folder in root directory and move the `.jar`-File)<br>
+
+**Maven**
 ```xml
 <dependency>
     <groupId>dev.mending</groupId>
@@ -16,7 +17,7 @@
     <systemPath>${project.basedir}/libs/WizardAPI-{VERSION}.jar</systemPath>
 </dependency>
 ```
-#### Gradle
+**Gradle**
 ```gradle
 compileOnly files('libs/WizardAPI-{VERSION}jar')
 ```
