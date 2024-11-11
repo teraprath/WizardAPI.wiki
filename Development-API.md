@@ -53,3 +53,4 @@ api.getWandByItem(ItemStack itemstack); // Get Wand by ItemStack
 api.isWand(ItemStack itemstack); // Checks if a ItemStack is a Wand
 api.getAllWands(); // Get all wands
 ```
+# Full Example
