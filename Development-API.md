@@ -5,7 +5,8 @@
 > ⚠️ Currently not available.
 
 ## Plugin Dependency
-You need to add WizardAPI as dependency in your plugin.
+You need to add WizardAPI as dependency in your plugin.<br>
+
 **plugin.yml**
 ```yaml
 depend: [WizardAPI]
